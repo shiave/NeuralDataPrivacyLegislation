@@ -1,0 +1,22 @@
+[
+    {
+      "bill_id": "CA_TEST_001",
+      "jurisdiction": "California",
+      "text_file": "bills_text/california.txt"
+    },
+    {
+      "bill_id": "CO_TEST_001",
+      "jurisdiction": "Colorado",
+      "text_file": "bills_text/colorado.txt"
+    },
+    {
+      "bill_id": "CT_TEST_001",
+      "jurisdiction": "Connecticut",
+      "text_file": "bills_text/connecticut.txt"
+    },
+    {
+      "bill_id": "MT_TEST_001",
+      "jurisdiction": "Montana",
+      "text_file": "bills_text/montana.txt"
+    }
+  ]
